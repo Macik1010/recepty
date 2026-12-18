@@ -2,15 +2,6 @@
   box-sizing: border-box;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background: url("images/background.jpg") center / cover no-repeat;
-  z-index: -1;
-  pointer-events: none;
-}
-
 body {
   font-family: 'Dancing Script', cursive;
   background: #fcf7f3;
@@ -19,13 +10,6 @@ body {
   padding: 28px;
   max-width: 1200px;
   margin-inline: auto;
-
-  background-image: url('images/background.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  min-height: 100vh;
 }
 
 h1 {
