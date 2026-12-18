@@ -2,8 +2,17 @@
   box-sizing: border-box;
 }
 
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("images/background.jpg") center / cover no-repeat;
+  z-index: -1;
+  pointer-events: none;
+}
+
 body {
-  font-family: 'Brush Script MT', cursive;
+  font-family: 'Dancing Script', cursive;
   background: #fcf7f3;
   color: #443936;
   margin: 0;
@@ -14,12 +23,13 @@ body {
   background-image: url('images/background.jpg');
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
   background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 
 h1 {
-  font-family: 'Brush Script MT', cursive;
+  font-family: 'Dancing Script', cursive;
   font-size: 2.5rem;
   font-weight: 500;
   color: #9e2031;
@@ -77,7 +87,7 @@ h1::after {
 }
 
 .karta h3 {
-  font-family: 'Brush Script MT', cursive;
+  font-family: 'Dancing Script', cursive;
   font-size: 1.2rem;
   font-weight: 500;
   color: #79515a;
@@ -129,6 +139,7 @@ dialog::backdrop {
 }
 
 #close-btn {
+  font-family: 'Dancing Script', cursive;
   position: sticky;
   top: 0;
   float: right;
@@ -152,7 +163,7 @@ dialog::backdrop {
 }
 
 .detail-hlavicka h2 {
-  font-family: 'Brush Script MT', cursive;
+  font-family: 'Dancing Script', cursive;
   font-size: 2.3rem;
   font-weight: 500;
   color: #9e2031;
@@ -218,7 +229,7 @@ dialog::backdrop {
 }
 
 .detail-telo h3 {
-  font-family: 'Brush Script MT', cursive;
+  font-family: 'Dancing Script', cursive;
   font-size: 1.45rem;
   font-weight: 500;
   color: #a85e69;
