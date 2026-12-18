@@ -1,0 +1,18 @@
+[
+    {
+        "id" : 1,
+        "nazev" : "svíčková",
+        "cas" : 120,
+        "tagy" : ["slane", "obed", "vecere"],
+        "postup" : "1. Připravte maso a omáčku. 2. Uvařte brambory. 3. Podávejte s knedlíkem.",
+        "ingredience" : ["hovězí svíčková", "mrkev", "celer", "petržel", "smotana", "brambory"]
+    },
+    {
+        "id" : 2,
+        "nazev" : "palacinky",
+        "cas" : 20,
+        "tagy" : ["sladke", "snidane", "vecere"],
+        "postup" : "1. smichej vsechny ingredience. 2. Opeč palacinky na pánvi. 3. Podávej s ovocem nebo džemem.",
+        "ingredience" : ["mouka", "vejce", "mleko", "cukr", "vanilka", "maslo"]
+    }
+]
