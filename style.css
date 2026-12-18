@@ -41,7 +41,7 @@ h1 {
   font-size: var(--text-4xl);
   font-weight: 500;
   color: #9e2031;
-  margin: 0 0 8px;
+  margin: 0 0 20px;
   letter-spacing: -1px;
 }
 
@@ -109,7 +109,7 @@ h1::after {
 .cas {
   margin: 0 0 12px;
   color: #a18d87;
-  font-size: var(--text-xl);
+  font-size: var(--text-lg);
 }
 
 /* Tags */
@@ -117,7 +117,7 @@ h1::after {
 .tagy {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 
 .tag {
@@ -125,7 +125,7 @@ h1::after {
   color: #9e2031;
   border-radius: 999px;
   padding: 4px 11px;
-  font-size: var(--text-xl);
+  font-size: var(--text-md);
 }
 
 /* Dialog */
@@ -152,8 +152,6 @@ dialog::backdrop {
   max-width: 1000px;
   margin: 25px auto;
 }
-
-/* Close button */
 
 #close-btn {
   font-family: var(--font-family);
@@ -185,7 +183,7 @@ dialog::backdrop {
   font-size: var(--text-3xl);
   font-weight: 500;
   color: #9e2031;
-  margin: 0 0 10px;
+  margin: 0 0 12px;
 }
 
 /* Servings */
@@ -346,4 +344,17 @@ dialog::backdrop {
   .detail-telo section {
     padding: 17px;
   }
+}
+
+button,
+input,
+.karta {
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
 }
