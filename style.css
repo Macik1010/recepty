@@ -1,69 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: system-ui, sans-serif;
-  background: #fdf6ec;
-  color: #2b2b2b;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #fcf7f3;
+  color: #443936;
   margin: 0;
-  padding: 16px;
+  padding: 28px;
+  max-width: 1200px;
+  margin-inline: auto;
 }
 
 h1 {
-  margin: 0 0 12px;
-  color: #c0392b;
+  font-family: Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: #9e2031;
+  margin: 0 0 8px;
+  letter-spacing: -1px;
 }
 
-/* hledání */
+h1::after {
+  content: "♡";
+  font-size: 1.5rem;
+  margin-left: 10px;
+  color: #d99aa1;
+}
+
 .topnav {
   display: flex;
   gap: 8px;
-  margin-bottom: 16px;
+  margin: 22px 0 24px;
 }
 
 .topnav input {
   flex: 1;
-  padding: 10px 12px;
+  padding: 13px 17px;
   font-size: 1rem;
-  border: 1px solid #ccc;
-  border-radius: 8px;
+  font-family: inherit;
+  color: #443936;
+  background: white;
+  border: 1px solid #eadbd7;
+  border-radius: 12px;
+  outline: none;
+  transition: 0.2s;
 }
 
-.topnav button {
-  padding: 10px 16px;
-  font-size: 1rem;
-  border: none;
-  border-radius: 8px;
-  background: #c0392b;
-  color: white;
+.topnav input:focus {
+  border-color: #cb8992;
+  box-shadow: 0 0 0 3px rgba(203, 137, 146, 0.12);
 }
 
-/* mřížka karet */
+.topnav input::placeholder {
+  color: #b5a5a0;
+}
+
 #recepty {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
 }
 
 .karta {
-  background: white;
-  border: 1px solid #e5dccd;
-  border-radius: 12px;
-  padding: 14px;
+  background: #fff;
+  border: 1px solid #eee1dc;
+  border-radius: 16px;
+  padding: 18px;
   cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  box-shadow: 0 3px 12px rgba(100, 65, 55, 0.035);
 }
 
 .karta:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+  border-color: #e4bfc1;
+  box-shadow: 0 8px 22px rgba(100, 65, 55, 0.09);
 }
 
 .karta h3 {
-  margin: 0 0 6px;
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #79515a;
+  margin: 0 0 10px;
 }
 
 .cas {
-  margin: 0 0 8px;
-  color: #777;
+  margin: 0 0 12px;
+  color: #a18d87;
+  font-size: 0.9rem;
 }
 
-/* tagy jako štítky */
+/* ===== TAGY ===== */
+
 .tagy {
   display: flex;
   flex-wrap: wrap;
@@ -71,13 +101,13 @@ h1 {
 }
 
 .tag {
-  background: #f3e3d0;
+  background: #f9eceb;
+  color: #9e2031;
   border-radius: 999px;
-  padding: 2px 10px;
-  font-size: 0.85rem;
+  padding: 4px 11px;
+  font-size: 0.8rem;
 }
 
-/* detail přes celou obrazovku */
 dialog {
   width: 100%;
   height: 100%;
@@ -85,59 +115,64 @@ dialog {
   max-height: none;
   margin: 0;
   border: none;
-  padding: 16px;
-  box-sizing: border-box;
+  padding: 28px;
   overflow-y: auto;
-  background: #fdf6ec;
+  background: #fcf7f3;
+  color: #443936;
+}
+
+dialog::backdrop {
+  background: rgba(57, 39, 36, 0.4);
+  backdrop-filter: blur(3px);
+}
+
+#recept-detail {
+  max-width: 1000px;
+  margin: 25px auto;
 }
 
 #close-btn {
   position: sticky;
   top: 0;
   float: right;
-  width: 44px;
-  height: 44px;
-  font-size: 1.4rem;
-  border: none;
+  width: 42px;
+  height: 42px;
+  font-size: 1.2rem;
+  border: 1px solid #ead5d3;
   border-radius: 50%;
-  background: #c0392b;
+  background: white;
+  color: #a85e69;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#close-btn:hover {
+  background: #9e2031;
   color: white;
 }
 
 .detail-hlavicka {
-  border-bottom: 2px solid #e5dccd;
-  padding-bottom: 12px;
-  margin-bottom: 16px;
+  border-bottom: 1px solid #eadbd7;
+  padding-bottom: 22px;
+  margin-bottom: 24px;
 }
 
 .detail-hlavicka h2 {
-  margin: 0 0 4px;
-  font-size: 2rem;
+  font-family: Georgia, serif;
+  font-size: 2.3rem;
+  font-weight: 500;
+  color: #9e2031;
+  margin: 0 0 10px;
 }
 
-/* ingredience vlevo, postup vpravo */
-.detail-telo {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 32px;
-}
-
-.detail-telo h3 {
-  margin-top: 0;
-}
-
-.detail-telo li {
-  margin-bottom: 8px;
-  line-height: 15px;
-}
 .porce {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  margin-top: 12px;
-  padding: 0px;
+  margin-top: 16px;
+  padding: 5px;
   background: white;
-  border: 1px solid #e5dccd;
+  border: 1px solid #eadbd7;
   border-radius: 999px;
 }
 
@@ -145,7 +180,9 @@ dialog {
   min-width: 120px;
   margin: 0;
   text-align: center;
+  font-size: 0.9rem;
   font-weight: 600;
+  color: #9e2031;
 }
 
 .porce button {
@@ -155,11 +192,128 @@ dialog {
   line-height: 1;
   border: none;
   border-radius: 50%;
-  background: #c0392b;
+  background: #9e2031;
   color: white;
+  cursor: pointer;
   touch-action: manipulation;
+  transition: 0.2s;
+}
+
+.porce button:hover:not(:disabled) {
+  background: #995d68;
+  transform: scale(1.07);
 }
 
 .porce button:disabled {
   opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.detail-telo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.detail-telo section {
+  background: white;
+  border: 1px solid #eee1dc;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(100, 65, 55, 0.035);
+}
+
+.detail-telo h3 {
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: #a85e69;
+  margin: 0 0 18px;
+}
+
+#ingredience-seznam {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#ingredience-seznam li {
+  background: #fcf7f3;
+  border: 1px solid #f0e2dd;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 9px;
+  line-height: 1.4;
+  transition: 0.2s;
+}
+
+#ingredience-seznam li:last-child {
+  margin-bottom: 0;
+}
+
+#ingredience-seznam li:hover {
+  background: #f9edeb;
+  border-color: #e5c4c3;
+}
+
+/* ===== POSTUP ===== */
+
+.detail-telo ol {
+  padding-left: 28px;
+  margin: 0;
+}
+
+.detail-telo ol li {
+  padding-left: 6px;
+  margin-bottom: 14px;
+  line-height: 1.7;
+  color: #655650;
+}
+
+.detail-telo ol li::marker {
+  color: #b8757e;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  #recepty {
+    grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+    gap: 11px;
+  }
+
+  .karta {
+    padding: 14px;
+  }
+
+  dialog {
+    padding: 18px;
+  }
+
+  #recept-detail {
+    margin: 18px auto;
+  }
+
+  .detail-hlavicka h2 {
+    font-size: 1.8rem;
+  }
+
+  .detail-telo section {
+    padding: 17px;
+  }
+}
+
+.recept-obrazek {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 11px;
+  margin-bottom: 12px;
 }

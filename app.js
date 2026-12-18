@@ -16,6 +16,7 @@ function zobrazRecept(r)
     const div = document.createElement("div");
     div.className = "karta";
     div.innerHTML = `
+      <img class="recept-obrazek" src="${r.obrazek}" alt="${r.nazev}">
       <h3>${r.nazev}</h3>
       <p class="cas">${r.cas} min</p>
       <div class="tagy">${tagyHtml(r.tagy)}</div>

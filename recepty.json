@@ -14,7 +14,8 @@
             { "nazev": "hovězí svíčková", "pocet": 500, "jednotka": "g" },
             { "nazev": "mrkev", "pocet": 2, "jednotka": "ks" },
             { "nazev": "smetana", "pocet": 200, "jednotka": "ml" }
-        ]
+        ],
+        "obrazek": "images/palacinky.jpg"
     },
     {
         "id" : 2,
@@ -30,6 +31,7 @@
             { "nazev": "hovězí svíčková", "pocet": 500, "jednotka": "g" },
             { "nazev": "mrkev", "pocet": 2, "jednotka": "ks" },
             { "nazev": "smetana", "pocet": 200, "jednotka": "ml" }
-        ]
+        ],
+        "obrazek": "images/palacinky.jpg"
     }
 ]
