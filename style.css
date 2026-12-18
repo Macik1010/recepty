@@ -109,7 +109,7 @@ h1::after {
 .cas {
   margin: 0 0 12px;
   color: #a18d87;
-  font-size: var(--text-lg);
+  font-size: var(--text-md);
 }
 
 /* Tags */
