@@ -3,17 +3,23 @@
 }
 
 body {
-  font-family: "Segoe UI", system-ui, sans-serif;
+  font-family: 'Brush Script MT', cursive;
   background: #fcf7f3;
   color: #443936;
   margin: 0;
   padding: 28px;
   max-width: 1200px;
   margin-inline: auto;
+
+  background-image: url('images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
 }
 
 h1 {
-  font-family: Georgia, serif;
+  font-family: 'Brush Script MT', cursive;
   font-size: 2.5rem;
   font-weight: 500;
   color: #9e2031;
@@ -70,14 +76,8 @@ h1::after {
   box-shadow: 0 3px 12px rgba(100, 65, 55, 0.035);
 }
 
-.karta:hover {
-  transform: translateY(-4px);
-  border-color: #e4bfc1;
-  box-shadow: 0 8px 22px rgba(100, 65, 55, 0.09);
-}
-
 .karta h3 {
-  font-family: Georgia, serif;
+  font-family: 'Brush Script MT', cursive;
   font-size: 1.2rem;
   font-weight: 500;
   color: #79515a;
@@ -89,8 +89,6 @@ h1::after {
   color: #a18d87;
   font-size: 0.9rem;
 }
-
-/* ===== TAGY ===== */
 
 .tagy {
   display: flex;
@@ -117,6 +115,7 @@ dialog {
   overflow-y: auto;
   background: #fcf7f3;
   color: #443936;
+  
 }
 
 dialog::backdrop {
@@ -143,23 +142,17 @@ dialog::backdrop {
   transition: 0.2s;
 }
 
-#close-btn:hover {
-  background: #9e2031;
-  color: white;
-}
 #close-btn:active {
   transform: scale(0.95);
 }
 
 
 .detail-hlavicka {
-  border-bottom: 1px solid #eadbd7;
-  padding-bottom: 22px;
   margin-bottom: 24px;
 }
 
 .detail-hlavicka h2 {
-  font-family: Georgia, serif;
+  font-family: 'Brush Script MT', cursive;
   font-size: 2.3rem;
   font-weight: 500;
   color: #9e2031;
@@ -225,7 +218,7 @@ dialog::backdrop {
 }
 
 .detail-telo h3 {
-  font-family: Georgia, serif;
+  font-family: 'Brush Script MT', cursive;
   font-size: 1.45rem;
   font-weight: 500;
   color: #a85e69;
@@ -251,8 +244,6 @@ dialog::backdrop {
   margin-bottom: 0;
 }
 
-/* ===== POSTUP ===== */
-
 .detail-telo ol {
   padding-left: 28px;
   margin: 0;
@@ -261,7 +252,7 @@ dialog::backdrop {
 .detail-telo ol li {
   padding-left: 6px;
   margin-bottom: 14px;
-  line-height: 1.7;
+  line-height: 1.4;
   color: #655650;
 }
 

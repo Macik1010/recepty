@@ -35,8 +35,8 @@ function zobrazDetail(r) {
   document.getElementById("recept-detail").innerHTML = `
     <header class="detail-hlavicka">
       <h2>${r.nazev}</h2>
-      <p class="cas">${r.cas} min</p>
-      ${r.casPripravy && r.casPripravy !== "0" ? `<p class="cas"> Doba přípravy: ${r.casPripravy}</p>` : ""}
+      <p class="cas">- ${r.cas} min</p>
+      ${r.casPripravy && r.casPripravy !== "0" ? `<p class="cas"> - Doba přípravy: ${r.casPripravy}</p>` : ""}
       <div class="tagy">${tagyHtml(r.tagy)}</div>
       <div class="porce">
         <button id="serv-btn-decrease">−</button>
@@ -65,8 +65,8 @@ function zobrazDetail(r) {
   function prekresli() {
     const koeficient = porce / r.pocetPorci;
     seznam.innerHTML = r.ingredience
-      .map(i => `<li>${Math.round(i.pocet * koeficient * 100) / 100} ${i.jednotka} ${i.nazev}</li>`)
-      .join("");
+    .map(i => `<li>${i.pocet === 0 ? "+" : Math.round(i.pocet * koeficient * 100) / 100} ${i.jednotka} ${i.nazev}</li>`)
+    .join("");
     text.textContent = `Počet porcí: ${porce}`;
     minus.disabled = porce <= 1;
   }
