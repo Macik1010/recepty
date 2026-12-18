@@ -11,9 +11,17 @@
 
 <body>
   <h1>Moje recepty</h1>
-  <div id="recepty"></div>
-  <div id="recept-detail"></div>
 
+  <div class = "topnav"> 
+    <input type="text" id="search" placeholder="Hledat recepty...">
+    <button id="search-btn">Hledat</button>
+  </div>
+
+  <div id="recepty"></div>
+  <dialog id = "recept-dialog">
+    <button id="close-btn">X</button>
+    <div id="recept-detail"></div>
+    </dialog>
 </body>
 
 </html>
