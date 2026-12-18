@@ -24,22 +24,5 @@
             { "nazev": "cukr moučka na obalení", "pocet": 0, "jednotka": "" }
         ],
         "obrazek": "images/crinkles.jpg"
-    },
-    {
-        "id" : 2,
-        "nazev" : "palacinky",
-        "cas" : 20,
-        "tagy" : ["sladke", "snidane", "vecere"],
-        "postup": [
-            "Připravte testo.",
-            "Na panev."
-        ],
-        "pocetPorci": 2,
-        "ingredience": [
-            { "nazev": "hovězí svíčková", "pocet": 500, "jednotka": "g" },
-            { "nazev": "mrkev", "pocet": 2, "jednotka": "ks" },
-            { "nazev": "smetana", "pocet": 200, "jednotka": "ml" }
-        ],
-        "obrazek": "images/palacinky.jpg"
     }
 ]
