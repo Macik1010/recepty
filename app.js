@@ -11,7 +11,7 @@ function tagyHtml(tagy) {
   return tagy.map(t => `<span class="tag">${t}</span>`).join("");
 }
 
-function zobrazRecept(r)
+function zobrazRecept(r) 
 {
     const div = document.createElement("div");
     div.className = "karta";
@@ -19,6 +19,7 @@ function zobrazRecept(r)
       <img class="recept-obrazek" src="${r.obrazek}" alt="${r.nazev}">
       <h3>${r.nazev}</h3>
       <p class="cas">${r.cas} min</p>
+      ${r.casPripravy && r.casPripravy !== "0" ? `<p class="cas">Doba přípravy: ${r.casPripravy}</p>` : ""}
       <div class="tagy">${tagyHtml(r.tagy)}</div>
     `;
 
@@ -35,6 +36,7 @@ function zobrazDetail(r) {
     <header class="detail-hlavicka">
       <h2>${r.nazev}</h2>
       <p class="cas">${r.cas} min</p>
+      ${r.casPripravy && r.casPripravy !== "0" ? `<p class="cas"> Doba přípravy: ${r.casPripravy}</p>` : ""}
       <div class="tagy">${tagyHtml(r.tagy)}</div>
       <div class="porce">
         <button id="serv-btn-decrease">−</button>

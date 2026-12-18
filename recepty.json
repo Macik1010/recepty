@@ -1,21 +1,29 @@
 [
     {
         "id" : 1,
-        "nazev" : "svíčková",
-        "cas" : 120,
-        "tagy" : ["slane", "obed", "vecere"],
+        "nazev" : "Crinkles",
+        "cas" : 70,
+        "casPripravy" : "4h",
+        "tagy" : ["Sladké", "Cukroví"],
         "postup": [
-            "Připravte maso a omáčku.",
-            "Uvařte brambory.",
-            "Podávejte s knedlíkem."
+            "Smícháme cukr se změklým máslem a utřeme (/mixerem).",
+            "Přidáme vajíčka a mixujeme do hladka.",
+            "Následně smícháme s kakaeam a poté moukou s kypřícím práškem.",
+            "Těsto na čtyři hodiny do lednice.",
+            "Uděláme kuličky a znovu do lednice na 15minut.",
+            "Nakonec obalíme v cukru a pečeme na 175 stupňů 14 minut(podle velikosti)."
         ],
         "pocetPorci": 4,
         "ingredience": [
-            { "nazev": "hovězí svíčková", "pocet": 500, "jednotka": "g" },
-            { "nazev": "mrkev", "pocet": 2, "jednotka": "ks" },
-            { "nazev": "smetana", "pocet": 200, "jednotka": "ml" }
+            { "nazev": "máslo", "pocet": 57, "jednotka": "g" },
+            { "nazev": "cukr krupice", "pocet": 200, "jednotka": "g" },
+            { "nazev": "hladká mouka", "pocet": 125, "jednotka": "g" },
+            { "nazev": "vejce", "pocet": 2, "jednotka": "ks" },
+            { "nazev": "kakao", "pocet": 63, "jednotka": "g" },
+            { "nazev": "lžíčka kypřícího prášku", "pocet": 1, "jednotka": "ks" },
+            { "nazev": "cukr moučka na obalení", "pocet": 0, "jednotka": "" }
         ],
-        "obrazek": "images/palacinky.jpg"
+        "obrazek": "images/crinkles.jpg"
     },
     {
         "id" : 2,
