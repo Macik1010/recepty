@@ -4,15 +4,32 @@
         "nazev" : "svíčková",
         "cas" : 120,
         "tagy" : ["slane", "obed", "vecere"],
-        "postup" : "1. Připravte maso a omáčku. 2. Uvařte brambory. 3. Podávejte s knedlíkem.",
-        "ingredience" : ["hovězí svíčková", "mrkev", "celer", "petržel", "smotana", "brambory"]
+        "postup": [
+            "Připravte maso a omáčku.",
+            "Uvařte brambory.",
+            "Podávejte s knedlíkem."
+        ],
+        "pocetPorci": 4,
+        "ingredience": [
+            { "nazev": "hovězí svíčková", "pocet": 500, "jednotka": "g" },
+            { "nazev": "mrkev", "pocet": 2, "jednotka": "ks" },
+            { "nazev": "smetana", "pocet": 200, "jednotka": "ml" }
+        ]
     },
     {
         "id" : 2,
         "nazev" : "palacinky",
         "cas" : 20,
         "tagy" : ["sladke", "snidane", "vecere"],
-        "postup" : "1. smichej vsechny ingredience. 2. Opeč palacinky na pánvi. 3. Podávej s ovocem nebo džemem.",
-        "ingredience" : ["mouka", "vejce", "mleko", "cukr", "vanilka", "maslo"]
+        "postup": [
+            "Připravte testo.",
+            "Na panev."
+        ],
+        "pocetPorci": 2,
+        "ingredience": [
+            { "nazev": "hovězí svíčková", "pocet": 500, "jednotka": "g" },
+            { "nazev": "mrkev", "pocet": 2, "jednotka": "ks" },
+            { "nazev": "smetana", "pocet": 200, "jednotka": "ml" }
+        ]
     }
 ]

@@ -7,14 +7,18 @@ async function start() {
   zobrazRecepty();    
 }
 
-function zobrazRecept(r) 
+function tagyHtml(tagy) {
+  return tagy.map(t => `<span class="tag">${t}</span>`).join("");
+}
+
+function zobrazRecept(r)
 {
     const div = document.createElement("div");
     div.className = "karta";
     div.innerHTML = `
-    <h3>${r.nazev}</h3>
-    <p>${r.cas} min</p>
-    <p>${r.tagy.join(", ")}</p>
+      <h3>${r.nazev}</h3>
+      <p class="cas">${r.cas} min</p>
+      <div class="tagy">${tagyHtml(r.tagy)}</div>
     `;
 
     div.addEventListener("click", () => {
@@ -24,14 +28,50 @@ function zobrazRecept(r)
 }
 
 function zobrazDetail(r) {
+  let porce = r.pocetPorci;
+
   document.getElementById("recept-detail").innerHTML = `
-    <h2>${r.nazev}</h2>
-    <p>${r.cas} min</p>
-    <h3>Ingredience</h3>
-    <p>${r.ingredience.join(", ")}</p>
-    <h3>Postup</h3>
-    <p>${r.postup}</p>
+    <header class="detail-hlavicka">
+      <h2>${r.nazev}</h2>
+      <p class="cas">${r.cas} min</p>
+      <div class="tagy">${tagyHtml(r.tagy)}</div>
+      <div class="porce">
+        <button id="serv-btn-decrease">−</button>
+        <span id="serv-text"></span>
+        <button id="serv-btn-increase">+</button>
+      </div>
+    </header>
+
+    <div class="detail-telo">
+      <section>
+        <h3>Ingredience</h3>
+        <ul id="ingredience-seznam"></ul>
+      </section>
+      <section>
+        <h3>Postup</h3>
+        <ol>${r.postup.map(krok => `<li>${krok}</li>`).join("")}</ol>
+      </section>
+    </div>
   `;
+
+  const seznam = document.getElementById("ingredience-seznam");
+  const text = document.getElementById("serv-text");
+  const plus = document.getElementById("serv-btn-increase");
+  const minus = document.getElementById("serv-btn-decrease");
+
+  function prekresli() {
+    const koeficient = porce / r.pocetPorci;
+    seznam.innerHTML = r.ingredience
+      .map(i => `<li>${Math.round(i.pocet * koeficient * 100) / 100} ${i.jednotka} ${i.nazev}</li>`)
+      .join("");
+    text.textContent = `Počet porcí: ${porce}`;
+    minus.disabled = porce <= 1;
+  }
+
+  plus.addEventListener("click", () => { porce++; prekresli(); });
+  minus.addEventListener("click", () => { if (porce > 1) { porce--; prekresli(); } });
+
+  prekresli();
   document.getElementById("recept-dialog").showModal();
 }
 
@@ -73,14 +113,14 @@ function vyhledejRecepty(string)
     zobrazRecepty(string);
 }
 
-document.getElementById("search-btn").addEventListener("click", () => {
-    vyhledejRecepty(document.getElementById("search").value);
-});
-
 document.getElementById("search").addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
         vyhledejRecepty(e.target.value);
     }
+});
+
+document.getElementById("search").addEventListener("input", (e) => {
+    vyhledejRecepty(e.target.value);
 });
 
 document.getElementById("close-btn").addEventListener("click", () => {
