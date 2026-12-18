@@ -157,6 +157,7 @@ dialog {
   border-radius: 50%;
   background: #c0392b;
   color: white;
+  touch-action: manipulation;
 }
 
 .porce button:disabled {
