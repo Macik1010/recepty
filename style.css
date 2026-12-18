@@ -95,8 +95,6 @@ dialog {
   position: sticky;
   top: 0;
   float: right;
-  z-index: 2;
-  margin-top: 38px;
   width: 44px;
   height: 44px;
   font-size: 1.4rem;
@@ -105,10 +103,8 @@ dialog {
   background: #c0392b;
   color: white;
 }
+
 .detail-hlavicka {
-  position: relative;
-  box-sizing: border-box;
-  min-height: 120px;
   border-bottom: 2px solid #e5dccd;
   padding-bottom: 12px;
   margin-bottom: 16px;
@@ -132,23 +128,19 @@ dialog {
 
 .detail-telo li {
   margin-bottom: 8px;
-  line-height: 1.5;
+  line-height: 15px;
 }
-
 .porce {
-  position: absolute;
-  top: 38px;
-  right: 56px;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 12px;
-  height: 44px;
-  box-sizing: border-box;
-  padding: 0 6px;
+  margin-top: 12px;
+  padding: 0px;
   background: white;
   border: 1px solid #e5dccd;
   border-radius: 999px;
 }
+
 #serv-text {
   min-width: 120px;
   margin: 0;
