@@ -1,9 +1,30 @@
+
 * {
   box-sizing: border-box;
 }
-:root{
-    --font-family: 'system-ui', cursive;
+
+@font-face {
+  font-family: 'MujFont';
+  src: url('font.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
 }
+
+:root {
+  --font-family: 'MujFont', sans-serif;
+
+  --text-xs: 0.8rem;
+  --text-sm: 0.9rem;
+  --text-base: 1rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.35rem;
+  --text-2xl: 1.7rem;
+  --text-3xl: 2.2rem;
+  --text-4xl: 2.7rem;
+}
+
+/* General */
 
 body {
   font-family: var(--font-family);
@@ -15,9 +36,11 @@ body {
   margin-inline: auto;
 }
 
+/* Main heading */
+
 h1 {
   font-family: var(--font-family);
-  font-size: 2.5rem;
+  font-size: var(--text-4xl);
   font-weight: 500;
   color: #9e2031;
   margin: 0 0 8px;
@@ -26,10 +49,12 @@ h1 {
 
 h1::after {
   content: "♡";
-  font-size: 1.5rem;
+  font-size: var(--text-2xl);
   margin-left: 10px;
   color: #d99aa1;
 }
+
+/* Search */
 
 .topnav {
   display: flex;
@@ -40,7 +65,7 @@ h1::after {
 .topnav input {
   flex: 1;
   padding: 13px 17px;
-  font-size: 1rem;
+  font-size: var(--text-base);
   font-family: inherit;
   color: #443936;
   background: white;
@@ -57,6 +82,8 @@ h1::after {
 .topnav input::placeholder {
   color: #b5a5a0;
 }
+
+/* Recipe grid */
 
 #recepty {
   display: grid;
@@ -75,7 +102,7 @@ h1::after {
 
 .karta h3 {
   font-family: var(--font-family);
-  font-size: 1.2rem;
+  font-size: var(--text-xl);
   font-weight: 500;
   color: #79515a;
   margin: 0 0 10px;
@@ -84,8 +111,10 @@ h1::after {
 .cas {
   margin: 0 0 12px;
   color: #a18d87;
-  font-size: 0.9rem;
+  font-size: var(--text-sm);
 }
+
+/* Tags */
 
 .tagy {
   display: flex;
@@ -98,8 +127,10 @@ h1::after {
   color: #9e2031;
   border-radius: 999px;
   padding: 4px 11px;
-  font-size: 0.8rem;
+  font-size: var(--text-xs);
 }
+
+/* Dialog */
 
 dialog {
   width: 100%;
@@ -112,7 +143,6 @@ dialog {
   overflow-y: auto;
   background: #fcf7f3;
   color: #443936;
-  
 }
 
 dialog::backdrop {
@@ -125,6 +155,8 @@ dialog::backdrop {
   margin: 25px auto;
 }
 
+/* Close button */
+
 #close-btn {
   font-family: var(--font-family);
   position: sticky;
@@ -132,7 +164,7 @@ dialog::backdrop {
   float: right;
   width: 42px;
   height: 42px;
-  font-size: 1.2rem;
+  font-size: var(--text-xl);
   border-radius: 50%;
   background: white;
   color: #a85e69;
@@ -144,6 +176,7 @@ dialog::backdrop {
   transform: scale(0.95);
 }
 
+/* Detail heading */
 
 .detail-hlavicka {
   margin-bottom: 24px;
@@ -151,11 +184,13 @@ dialog::backdrop {
 
 .detail-hlavicka h2 {
   font-family: var(--font-family);
-  font-size: 2.3rem;
+  font-size: var(--text-3xl);
   font-weight: 500;
   color: #9e2031;
   margin: 0 0 10px;
 }
+
+/* Servings */
 
 .porce {
   display: inline-flex;
@@ -171,7 +206,7 @@ dialog::backdrop {
   min-width: 120px;
   margin: 0;
   text-align: center;
-  font-size: 0.9rem;
+  font-size: var(--text-base);
   font-weight: 600;
   color: #9e2031;
 }
@@ -179,7 +214,7 @@ dialog::backdrop {
 .porce button {
   width: 36px;
   height: 36px;
-  font-size: 1.3rem;
+  font-size: var(--text-xl);
   line-height: 1;
   border: none;
   border-radius: 50%;
@@ -193,6 +228,7 @@ dialog::backdrop {
 .porce button:hover:not(:disabled) {
   transform: scale(1.07);
 }
+
 .porce button:active:not(:disabled) {
   transform: scale(0.95);
 }
@@ -201,6 +237,8 @@ dialog::backdrop {
   opacity: 0.35;
   cursor: not-allowed;
 }
+
+/* Detail content */
 
 .detail-telo {
   display: grid;
@@ -217,11 +255,13 @@ dialog::backdrop {
 
 .detail-telo h3 {
   font-family: var(--font-family);
-  font-size: 1.45rem;
+  font-size: var(--text-2xl);
   font-weight: 500;
   color: #a85e69;
   margin: 0 0 18px;
 }
+
+/* Ingredients */
 
 #ingredience-seznam {
   list-style: none;
@@ -235,12 +275,15 @@ dialog::backdrop {
   padding: 12px 15px;
   margin-bottom: 9px;
   line-height: 1.4;
+  font-size: var(--text-base);
   transition: 0.2s;
 }
 
 #ingredience-seznam li:last-child {
   margin-bottom: 0;
 }
+
+/* Instructions */
 
 .detail-telo ol {
   padding-left: 28px;
@@ -252,6 +295,7 @@ dialog::backdrop {
   margin-bottom: 14px;
   line-height: 1.4;
   color: #655650;
+  font-size: var(--text-base);
 }
 
 .detail-telo ol li::marker {
@@ -259,13 +303,25 @@ dialog::backdrop {
   font-weight: 600;
 }
 
+/* Recipe images */
+
+.recept-obrazek {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 11px;
+  margin-bottom: 12px;
+}
+
+/* Mobile */
+
 @media (max-width: 600px) {
   body {
     padding: 18px;
   }
 
   h1 {
-    font-size: 2rem;
+    font-size: var(--text-3xl);
   }
 
   #recepty {
@@ -286,18 +342,10 @@ dialog::backdrop {
   }
 
   .detail-hlavicka h2 {
-    font-size: 1.8rem;
+    font-size: var(--text-2xl);
   }
 
   .detail-telo section {
     padding: 17px;
   }
-}
-
-.recept-obrazek {
-  width: 100%;
-  height: 150px;
-  object-fit: cover;
-  border-radius: 11px;
-  margin-bottom: 12px;
 }
