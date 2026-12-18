@@ -1,32 +1,36 @@
+
 let recepty = [];
 
 async function start() {
   const odpoved = await fetch("recepty.json", { cache: "no-cache" });
   recepty = await odpoved.json();
-  console.log(recepty);  
-  zobrazRecepty();    
+  console.log(recepty);
+  zobrazRecepty();
 }
 
 function tagyHtml(tagy) {
   return tagy.map(t => `<span class="tag">${t}</span>`).join("");
 }
 
-function zobrazRecept(r) 
-{
-    const div = document.createElement("div");
-    div.className = "karta";
-    div.innerHTML = `
-      <img class="recept-obrazek" src="${r.obrazek}" alt="${r.nazev}">
-      <h3>${r.nazev}</h3>
-      <p class="cas">${r.cas} min</p>
-      ${r.casPripravy && r.casPripravy !== "0" ? `<p class="cas">Doba přípravy: ${r.casPripravy}</p>` : ""}
-      <div class="tagy">${tagyHtml(r.tagy)}</div>
-    `;
+function zobrazRecept(r) {
+  const div = document.createElement("div");
+  div.className = "karta";
 
-    div.addEventListener("click", () => {
-       zobrazDetail(r);
-    });
-    return div;
+  div.innerHTML = `
+    <img class="recept-obrazek" src="${r.obrazek}" alt="${r.nazev}">
+    <h3>${r.nazev}</h3>
+    <p class="cas">${r.cas} min</p>
+    ${r.casPripravy && r.casPripravy !== "0"
+      ? `<p class="cas">Doba přípravy: ${r.casPripravy}</p>`
+      : ""}
+    <div class="tagy">${tagyHtml(r.tagy)}</div>
+  `;
+
+  div.addEventListener("click", () => {
+    zobrazDetail(r);
+  });
+
+  return div;
 }
 
 function zobrazDetail(r) {
@@ -34,15 +38,24 @@ function zobrazDetail(r) {
 
   document.getElementById("recept-detail").innerHTML = `
     <header class="detail-hlavicka">
-      <h2>${r.nazev}</h2>
-      <p class="cas">- ${r.cas} min</p>
-      ${r.casPripravy && r.casPripravy !== "0" ? `<p class="cas"> - Doba přípravy: ${r.casPripravy}</p>` : ""}
-      <div class="tagy">${tagyHtml(r.tagy)}</div>
+
+      <div class="detail-title-row">
+        <h2>${r.nazev}</h2>
+        <div class="tagy">${tagyHtml(r.tagy)}</div>
+      </div>
+
+      <p class="cas">${r.cas} min</p>
+
+      ${r.casPripravy && r.casPripravy !== "0"
+        ? `<p class="cas">Doba přípravy: ${r.casPripravy}</p>`
+        : ""}
+
       <div class="porce">
         <button id="serv-btn-decrease">−</button>
         <span id="serv-text"></span>
         <button id="serv-btn-increase">+</button>
       </div>
+
     </header>
 
     <div class="detail-telo">
@@ -50,6 +63,7 @@ function zobrazDetail(r) {
         <h3>Ingredience</h3>
         <ul id="ingredience-seznam"></ul>
       </section>
+
       <section>
         <h3>Postup</h3>
         <ol>${r.postup.map(krok => `<li>${krok}</li>`).join("")}</ol>
@@ -64,17 +78,36 @@ function zobrazDetail(r) {
 
   function prekresli() {
     const koeficient = porce / r.pocetPorci;
+
     seznam.innerHTML = r.ingredience
-    .map(i => `<li>${i.pocet === 0 ? "+" : Math.round(i.pocet * koeficient * 100) / 100} ${i.jednotka} ${i.nazev}</li>`)
-    .join("");
+      .map(i => `
+        <li>
+          ${i.pocet === 0
+            ? "+"
+            : Math.round(i.pocet * koeficient * 100) / 100}
+          ${i.jednotka} ${i.nazev}
+        </li>
+      `)
+      .join("");
+
     text.textContent = `Počet porcí: ${porce}`;
     minus.disabled = porce <= 1;
   }
 
-  plus.addEventListener("click", () => { porce++; prekresli(); });
-  minus.addEventListener("click", () => { if (porce > 1) { porce--; prekresli(); } });
+  plus.addEventListener("click", () => {
+    porce++;
+    prekresli();
+  });
+
+  minus.addEventListener("click", () => {
+    if (porce > 1) {
+      porce--;
+      prekresli();
+    }
+  });
 
   prekresli();
+
   document.getElementById("recept-dialog").showModal();
 }
 
@@ -82,52 +115,46 @@ function bezDiakritiky(text) {
   return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
-function zobrazRecepty(string) 
-{
-    const receptyDiv = document.getElementById("recepty");
-    receptyDiv.innerHTML = "";
+function zobrazRecepty(string = "") {
+  const receptyDiv = document.getElementById("recepty");
+  receptyDiv.innerHTML = "";
 
-    for (const r of recepty)
-    {
-        if (string)
-        {
-            const nazev = bezDiakritiky(r.nazev.toLowerCase());
-            const str = bezDiakritiky(string.toLowerCase());
+  const hledanyText = bezDiakritiky(string.toLowerCase().trim());
 
-            const nazevSpravne = nazev.includes(str);
-            let tagSpravne = false;
+  for (const r of recepty) {
+    if (hledanyText) {
+      const nazev = bezDiakritiky(r.nazev.toLowerCase());
 
-            for (const tag of r.tagy)
-            {
-                tagSpravne = bezDiakritiky(tag.toLowerCase()).includes(str);
-                if (tagSpravne) break;
-            }
+      const nazevSpravne = nazev.includes(hledanyText);
 
-            if (!nazevSpravne && !tagSpravne) continue;
-        }
-        
-        const div = zobrazRecept(r);
-        receptyDiv.appendChild(div);
+      const tagSpravne = r.tagy.some(tag =>
+        bezDiakritiky(tag.toLowerCase()).includes(hledanyText)
+      );
+
+      if (!nazevSpravne && !tagSpravne) continue;
     }
+
+    const div = zobrazRecept(r);
+    receptyDiv.appendChild(div);
+  }
 }
 
-function vyhledejRecepty(string) 
-{
-    zobrazRecepty(string);
+function vyhledejRecepty(string) {
+  zobrazRecepty(string);
 }
 
 document.getElementById("search").addEventListener("keydown", (e) => {
-    if (e.key === "Enter") {
-        vyhledejRecepty(e.target.value);
-    }
+  if (e.key === "Enter") {
+    vyhledejRecepty(e.target.value);
+  }
 });
 
 document.getElementById("search").addEventListener("input", (e) => {
-    vyhledejRecepty(e.target.value);
+  vyhledejRecepty(e.target.value);
 });
 
 document.getElementById("close-btn").addEventListener("click", () => {
-    document.getElementById("recept-dialog").close();
+  document.getElementById("recept-dialog").close();
 });
 
 start();

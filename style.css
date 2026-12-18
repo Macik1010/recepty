@@ -107,7 +107,7 @@ h1::after {
 }
 
 .cas {
-  margin: 0 0 12px;
+  margin: 0 8px 12px;
   color: #a18d87;
   font-size: var(--text-md);
 }
@@ -118,6 +118,7 @@ h1::after {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  margin-top: 6px;
 }
 
 .tag {
@@ -192,7 +193,7 @@ dialog::backdrop {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  margin-top: 16px;
+  margin-top: 2px;
   padding: 5px;
   background: white;
   border-radius: 999px;
@@ -357,4 +358,21 @@ input,
 button:focus,
 button:focus-visible {
   outline: none;
+}
+
+
+.detail-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 0px;
+}
+
+.detail-title-row h2 {
+  margin: 10px 6px;   
+}
+
+.detail-title-row .tagy {
+  align-items: center;
 }
