@@ -36,8 +36,6 @@ body {
   margin-inline: auto;
 }
 
-/* Main heading */
-
 h1 {
   font-family: var(--font-family);
   font-size: var(--text-4xl);
@@ -111,7 +109,7 @@ h1::after {
 .cas {
   margin: 0 0 12px;
   color: #a18d87;
-  font-size: var(--text-sm);
+  font-size: var(--text-lg);
 }
 
 /* Tags */
@@ -127,7 +125,7 @@ h1::after {
   color: #9e2031;
   border-radius: 999px;
   padding: 4px 11px;
-  font-size: var(--text-xs);
+  font-size: var(--text-md);
 }
 
 /* Dialog */
