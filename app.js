@@ -36,6 +36,12 @@ function zobrazRecept(r) {
 function zobrazDetail(r) {
   let porce = r.pocetPorci;
 
+  let embedUrl = "";
+  if (r.odkaz) {
+    const cistaUrl = r.odkaz.split("?")[0].replace(/\/$/, "");
+    embedUrl = `${cistaUrl}/embed`;
+  }
+
   document.getElementById("recept-detail").innerHTML = `
     <header class="detail-hlavicka">
 
@@ -67,6 +73,24 @@ function zobrazDetail(r) {
       <section>
         <h3>Postup</h3>
         <ol>${r.postup.map(krok => `<li>${krok}</li>`).join("")}</ol>
+      </section>
+
+      <section>
+        ${r.odkaz
+        ? `<section class="video-sekce">
+            <h3>Video postup</h3>
+            <iframe
+              src="${embedUrl}"
+              width="400"
+              height="650"
+              frameborder="0"
+              scrolling="no"
+              allowtransparency="true"
+              allowfullscreen="true"
+              style="max-width: 100%; border-radius: 12px; border: 1px solid #ddd;">
+            </iframe>
+          </section>`
+        : ""}
       </section>
     </div>
   `;

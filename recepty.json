@@ -23,6 +23,178 @@
             { "nazev": "lžíčka kypřícího prášku", "pocet": 1, "jednotka": "ks" },
             { "nazev": "cukr moučka na obalení", "pocet": 0, "jednotka": "" }
         ],
-        "obrazek": "images/crinkles.jpg"
+        "obrazek": "images/crinkles.png",
+        "odkaz": "https://www.instagram.com/p/DfRZd7rtKWD/"
+    },
+    {
+        "id" : 2,
+        "nazev" : "Rafaelo buchta",
+        "cas" : 60,
+        "tagy" : ["Sladké", "Buchta"],
+        "postup": [
+            "Vejce vyšlehej s 1 vanilkovým cukrem a 1 hrnkem moučkového cukru do světlé pěny.",
+            "Přidej mouku smíchanou s práškem do pečiva a vlažné mléko. Všechno promíchej.",
+            "Těsto nalij do dortové formy.",
+            "Zbylý vanilkový cukr smíchej s ½ hrnkem moučkového cukru a kokosem.",
+            "Kokosovou směsí zasypej těsto.",
+            "Peč na 180 °C přibližně 40 minut.",
+            "A teď přichází ta nejlepší část! Ještě horkou buchtu zalij přímo z kelímku smetanou ke šlehání a nech vychladnout."
+        ],
+        "pocetPorci": 12,
+        "ingredience": [
+            { "nazev": "vejce", "pocet": 2, "jednotka": "ks" },
+            { "nazev": "vanilkový cukr", "pocet": 2, "jednotka": "ks" },
+            { "nazev": "moučkový cukr", "pocet": 1.5, "jednotka": "hrnku" },
+            { "nazev": "hladká mouka", "pocet": 2, "jednotka": "hrnky" },
+            { "nazev": "vlažné mléko", "pocet": 1, "jednotka": "hrnek" },
+            { "nazev": "strouhaný kokos", "pocet": 1, "jednotka": "hrnek" },
+            { "nazev": "prášek do pečiva", "pocet": 1, "jednotka": "ks" },
+            { "nazev": "smetana ke šlehání", "pocet": 1, "jednotka": "ks" },
+            { "nazev": "tuk na vymazání formy", "pocet": 0, "jednotka": "" }
+        ],
+        "obrazek": "images/rafaeloBuchta.png",
+        "odkaz": "https://www.instagram.com/p/Dg-9YsrRFnf/"
+    },
+    {
+        "id" : 3,
+        "nazev" : "Cookies",
+        "cas" : 45,
+        "tagy" : ["Sladké"],
+        "postup": [
+            "Na pánvi rozpusť máslo a za stálého míchání ho nech lehce zhnědnout a rozvonět.",
+            "Přelij ho do misky, přidej oba cukry, vejce, žloutek i vanilkový extrakt a promíchej.",
+            "Přisypej mouku s kypřícím práškem, zapracuj těsto a nech ho chvíli vychladnout.",
+            "Vmíchej nasekanou čokoládu (část si nech na vrch) a z těsta vytvaruj kuličky.",
+            "Na vrch kuliček zatlač zbylou čokoládu a dej je na 10–20 minut (ideálně déle) do mrazáku.",
+            "Peč na 200 °C asi 15 minut dohněda. Nakonec posyp špetkou soli a podávej ještě teplé."
+        ],
+        "pocetPorci": 12,
+        "ingredience": [
+            { "nazev": "máslo", "pocet": 150, "jednotka": "g" },
+            { "nazev": "hnědý cukr", "pocet": 200, "jednotka": "g" },
+            { "nazev": "bílý cukr", "pocet": 50, "jednotka": "g" },
+            { "nazev": "celý vejce", "pocet": 1, "jednotka": "ks" },
+            { "nazev": "žloutek", "pocet": 1, "jednotka": "ks" },
+            { "nazev": "vanilkový extrakt", "pocet": 3, "jednotka": "g" },
+            { "nazev": "hladká mouka", "pocet": 220, "jednotka": "g" },
+            { "nazev": "kypřící prášek", "pocet": 2, "jednotka": "g" },
+            { "nazev": "čokoládové kousky", "pocet": 0, "jednotka": "" }
+        ],
+        "obrazek": "images/cookies.png",
+        "odkaz": "https://www.instagram.com/p/DgAumkWRB6J/"
+    },
+    {
+        "id" : 4,
+        "nazev" : "Pesto grilled cheese",
+        "cas" : 10,
+        "tagy" : ["Slané", "Rychlé"],
+        "postup": [
+            "Na pánvi rozpusť máslo a vlož do něj plátky chleba.",
+            "Dva plátky potři pestem, poklaď na ně mozzarellu, rajčata a čerstvou bazalku.",
+            "Vše lehce zakápni balsamicem a přiklop zbylými plátky chleba.",
+            "Opeč z obou stran dozlatova, dokud chleba nezkřupne."
+        ],
+        "pocetPorci": 2,
+        "ingredience": [
+            { "nazev": "česnekový máslo", "pocet": 30, "jednotka": "g" },
+            { "nazev": "pesto", "pocet": 2, "jednotka": "polívkové lžice" },
+            { "nazev": "mozzarella", "pocet": 1, "jednotka": "ks" },
+            { "nazev": "rajčata", "pocet": 2, "jednotka": "ks" },
+            { "nazev": "bazalka", "pocet": 0, "jednotka": "" },
+            { "nazev": "balsamico", "pocet": 2, "jednotka": "čajové lžice" },
+            { "nazev": "chleba", "pocet": 4, "jednotka": "ks" }
+        ],
+        "obrazek": "images/pestoChleba.png",
+        "odkaz": "https://www.instagram.com/p/DdhHW2Vh_1G/"
+    },
+    {
+        "id" : 5,
+        "nazev" : "Banánový chleba",
+        "cas" : 80,
+        "tagy" : ["Sladké"],
+       "postup": [
+            "Vyšlehej máslo s oběma cukry a vanilkou do světlé pěny. Přidej vejce s řeckým jogurtem a promíchej.",
+            "Do směsi rozmačkej banány, pak vmíchej mouku, prášek do pečiva a skořici do hladkého těsta.",
+            "V malé misce smíchej všechny suroviny na skořicovou náplň.",
+            "Do formy vyložené pečicím papírem střídavě vrstvi těsto a skořicovou směs (skonči skořicovou vrstvou navrchu).",
+            "Peč na 180 °C přibližně 55–60 minut a poté nech koláč úplně vychladnout.",
+            "Na krém vyšlehej změklé máslo do světlé pěny, postupně přidej vanilku s moučkovým cukrem a nakonec vmíchej cream cheese.",
+            "Hotový krém natři na vychladlý koláč."
+        ],
+        "pocetPorci": 8,
+        "ingredience": [
+            { "nazev": "máslo nebo margarín (na těsto)", "pocet": 100, "jednotka": "g" },
+            { "nazev": "vejce", "pocet": 2, "jednotka": "ks" },
+            { "nazev": "zralé banány", "pocet": 2, "jednotka": "ks" },
+            { "nazev": "světlý třtinový cukr (na těsto)", "pocet": 100, "jednotka": "g" },
+            { "nazev": "cukr (na těsto)", "pocet": 40, "jednotka": "g" },
+            { "nazev": "vanilkový extrakt (na těsto)", "pocet": 1, "jednotka": "čajová lžička" },
+            { "nazev": "hladká mouka (na těsto)", "pocet": 200, "jednotka": "g" },
+            { "nazev": "prášek do pečiva", "pocet": 2, "jednotka": "čajové lžičky" },
+            { "nazev": "skořice (na těsto)", "pocet": 1, "jednotka": "čajová lžička" },
+            { "nazev": "řecký jogurt", "pocet": 60, "jednotka": "g" },
+            { "nazev": "rozpuštěné máslo (na skořicovou náplň)", "pocet": 50, "jednotka": "g" },
+            { "nazev": "světlý třtinový cukr (na náplň)", "pocet": 70, "jednotka": "g" },
+            { "nazev": "skořice (na náplň)", "pocet": 2, "jednotka": "čajové lžičky" },
+            { "nazev": "hladká mouka (na náplň)", "pocet": 5, "jednotka": "g" },
+            { "nazev": "cream cheese (na krém)", "pocet": 80, "jednotka": "g" },
+            { "nazev": "změklé máslo (na krém)", "pocet": 180, "jednotka": "g" },
+            { "nazev": "moučkový cukr (na krém)", "pocet": 280, "jednotka": "g" },
+            { "nazev": "vanilkový extrakt (na krém)", "pocet": 1, "jednotka": "čajová lžička" }
+        ],
+        "obrazek": "images/bananovyChleba.png",
+        "odkaz": "https://www.instagram.com/p/DeFE1UOokcf/"
+    },
+    {
+        "id" : 6,
+        "nazev" : "Rajčatový těstoviny s fetou",
+        "cas" : 40,
+        "tagy" : ["Slané", "Těstoviny"],
+        "postup": [
+            "Do zapékací mísy dej cherry rajčata, fetu a celou palici česneku se seříznutým vrškem. Zakápni olivovým olejem, posyp italským kořením, chilli vločkami, pepřem a přidej tymián.",
+            "Peč na 200 °C asi 35–40 minut, dokud rajčata nepopraskají a česnek nezměkne.",
+            "Mezitím uvař rigatoni v osolené vodě al dente. Před scezením si nech asi 200 ml vody z těstovin.",
+            "Z pekáčku vyndej stonky tymiánu a z palice vymačkej upečený česnek. Rajčata, fetu, česnek i všechnu šťávu dej do mixéru, přilij trochu vody z těstovin a rozmixuj dohladka.",
+            "Omáčku vrať do pekáčku, přidej uvařené těstoviny a nastrouhaný parmazán.",
+            "Vše důkladně promíchej (podle potřeby přidej ještě trochu vody z těstovin pro krémovou konzistenci) a podávej s čerstvou bazalkou, chilli vločkami a kapkou olivového oleje."
+        ],
+        "pocetPorci": 2,
+        "ingredience": [
+            { "nazev": "cherry rajčata", "pocet": 250, "jednotka": "g" },
+            { "nazev": "sýr feta (vcelku)", "pocet": 150, "jednotka": "g" },
+            { "nazev": "česnek (celá palice)", "pocet": 1, "jednotka": "ks" },
+            { "nazev": "extra panenský olivový olej", "pocet": 2, "jednotka": "polévkové lžíce" },
+            { "nazev": "italské koření", "pocet": 1, "jednotka": "čajová lžička" },
+            { "nazev": "chilli vločky", "pocet": 0.5, "jednotka": "čajové lžičky" },
+            { "nazev": "čerstvě mletý černý pepř", "pocet": 0.5, "jednotka": "čajové lžičky" },
+            { "nazev": "čerstvý tymián", "pocet": 3, "jednotka": "snítky" },
+            { "nazev": "těstoviny rigatoni", "pocet": 250, "jednotka": "g" },
+            { "nazev": "parmazán (jemně nastrouhaný)", "pocet": 50, "jednotka": "g" },
+            { "nazev": "voda z těstovin", "pocet": 200, "jednotka": "ml" }
+        ],
+        "obrazek": "images/tomatoPasta.png",
+        "odkaz": "https://www.instagram.com/p/Dcd8HjNiscM/"
+    },
+    {
+        "id" : 7,
+        "nazev" : "Jablka v županu",
+        "cas" : 35,
+        "tagy" : ["Sladké", "Ryhlé"],
+        "postup": [
+            "Jablka pořádně umyj, nakrájej na kolečka a z každého vykroj jadřinec.",
+            "Kolečka jablek obal ve skořicovém cukru.",
+            "Listové těsto nakrájej na proužky a obtoč jimi jednotlivá kolečka jablek.",
+            "Přendej je na plech, potři rozšlehaným vejcem a posyp zbytkem skořicového cukru.",
+            "Peč na 180 °C přibližně 20 minut dozlatova."
+        ],
+        "pocetPorci": 4,
+        "ingredience": [
+            { "nazev": "jablka", "pocet": 3, "jednotka": "ks" },
+            { "nazev": "skořicový cukr", "pocet": 2, "jednotka": "balení" },
+            { "nazev": "listové těsto", "pocet": 1, "jednotka": "ks" },
+            { "nazev": "vejce (na potření)", "pocet": 1, "jednotka": "ks" }
+        ],
+        "obrazek": "images/jablkaVZupanu.png",
+        "odkaz": "https://www.instagram.com/p/DcfkL0MMRpc/"
     }
 ]
